@@ -1,0 +1,52 @@
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* TITLE */
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* SEARCH */
+input {
+  background: #1e293b !important;
+  border: none !important;
+  color: white !important;
+}
+
+/* MOVIE CARD */
+.movie-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* hover effect */
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+/* overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(transparent, black);
+  width: 100%;
+  padding: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.movie-card:hover .overlay {
+  opacity: 1;
+}
