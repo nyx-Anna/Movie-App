@@ -23,7 +23,7 @@ A modern and responsive Movie Application built using React and the TMDB API. Us
 * Hovering over a movie shows additional details
 
 # Live Demo
-(Add your deployed link here)
+https://nyx-anna.github.io/Movie-App/
 
 # Learnings
 * Working with APIs in React
